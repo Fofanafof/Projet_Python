@@ -1,0 +1,29 @@
+[
+    {
+        "titre": "Une Dystopie ",
+        "auteur": "George Orwel",
+        "Annee_Pub": 1949,
+        "Identifiant": "KF23",
+        "Disponible": true,
+        "date_empriunt": null,
+        "date_retour": null
+    },
+    {
+        "titre": "Etranger",
+        "auteur": "Albert Camus",
+        "Annee_Pub": 1042,
+        "Identifiant": "KF24",
+        "Disponible": true,
+        "date_empriunt": null,
+        "date_retour": null
+    },
+    {
+        "titre": "Enfant noir",
+        "auteur": "Camara LAYE",
+        "Annee_Pub": 1899,
+        "Identifiant": "kf24",
+        "Disponible": true,
+        "date_empriunt": null,
+        "date_retour": null
+    }
+]
